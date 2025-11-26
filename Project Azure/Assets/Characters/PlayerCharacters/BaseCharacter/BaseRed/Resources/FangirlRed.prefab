@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8232633967420846367
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1047348286781711298, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_SortingLayer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1047348286781711298, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1812991543
+      objectReference: {fileID: 0}
+    - target: {fileID: 3560323001619843322, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: a01d291351496864f87c3914f5a8e9c9, type: 2}
+    - target: {fileID: 3678633230176326595, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalScale.x
+      value: -225
+      objectReference: {fileID: 0}
+    - target: {fileID: 3678633230176326595, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 225
+      objectReference: {fileID: 0}
+    - target: {fileID: 3678633230176326595, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3678633230176326595, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -50
+      objectReference: {fileID: 0}
+    - target: {fileID: 4465666722695437955, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314323, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_Name
+      value: FangirlRed
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 100
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6823053535039314348, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8349461072707125686, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: icon
+      value: 
+      objectReference: {fileID: 21300000, guid: d850e29d866ee204bb1a296d3ba7f530, type: 2}
+    - target: {fileID: 8349461072707125686, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: name
+      value: FangirlRed
+      objectReference: {fileID: 0}
+    - target: {fileID: 8557592143599361118, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: owner
+      value: 
+      objectReference: {fileID: 1151766394580862372}
+    - target: {fileID: 9024992043331428461, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 8349461072707125686, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6823053535039314323, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1151766394580862372}
+  m_SourcePrefab: {fileID: 100100000, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+--- !u!114 &324993988153503041 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8557592143599361118, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+  m_PrefabInstance: {fileID: 8232633967420846367}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9ae40dfe1cce274cb1cffe788631fe2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1116618430750921087 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9024992043331428448, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+  m_PrefabInstance: {fileID: 8232633967420846367}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6af81db595d15e041a0c229ab968d7d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!1 &3238206826295257228 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6823053535039314323, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+  m_PrefabInstance: {fileID: 8232633967420846367}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1151766394580862372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3238206826295257228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0784c42ac68b3d847a491eebdde166af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  name: FangirlRed
+  icon: {fileID: 21300000, guid: d850e29d866ee204bb1a296d3ba7f530, type: 2}
+  skills: []
+  unitTypes: 
+  slot: 0
+  playerCharacter: 1
+  baseStats: {fileID: 11400000, guid: 7f171af40e11077489849d09c76998ac, type: 2}
+  maxEnergy: 200
+  turnSpeed: 0
+  healthbar: {fileID: 5744636822661918609}
+  energybar: {fileID: 1116618430750921087}
+  statusEffectHolder: {fileID: 324993988153503041}
+  damageNumberGenerator: {fileID: 7989006778807840423}
+  animator: {fileID: 4839397150940674533}
+  persistentData:
+    items: []
+    skills: []
+    name: 
+--- !u!95 &4839397150940674533 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 3560323001619843322, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+  m_PrefabInstance: {fileID: 8232633967420846367}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5744636822661918609 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4465666722695437966, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+  m_PrefabInstance: {fileID: 8232633967420846367}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6af81db595d15e041a0c229ab968d7d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &7989006778807840423 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2062252461265543096, guid: b513dece1dc807346b2e55193c57bf14, type: 3}
+  m_PrefabInstance: {fileID: 8232633967420846367}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf334443590e0814cba4cf4eaa03c79a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 

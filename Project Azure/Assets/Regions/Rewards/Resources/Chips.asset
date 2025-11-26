@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 105c5e8ce6037d4439b5f52caf1fb8a8, type: 3}
+  m_Name: Chips
+  m_EditorClassIdentifier: 
+  icon: {fileID: 2800000, guid: f778d90b046175a46a48930bb62d00ed, type: 3}
+  shavings: 0
+  chips: 5
+  drmKeys: 0
+  fullz: 0
+  item:
+    name: 
+    level: 0
+    type: 0
+    set: 0
+    rarity: 0
+    serialNumber: 
+    mainStat:
+      value: 0
+      type: 0

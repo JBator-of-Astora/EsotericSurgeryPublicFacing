@@ -1,0 +1,5 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scenes/BattleSelect/NewBattleSelect/SkillButton.uss?fileID=7433441132597879392&amp;guid=f95f704e1b124fd43997d3db8d411034&amp;type=3#SkillButton" />
+    <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+    <engine:Button text="Button" name="ExperimentButton" class="sectionButton" style="width: 70px; height: 70px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+</engine:UXML>

@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7dc9d6294a77df54d947ec710074c4fa, type: 3}
+  m_Name: FaeaStats
+  m_EditorClassIdentifier: 
+  health: 5
+  attack: 100
+  speed: 300
+  defense: 5
+  crit: 5
+  critDamage: 0
+  dodge: 5
+  accuracy: 5

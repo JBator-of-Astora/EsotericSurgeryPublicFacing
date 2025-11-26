@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16e80d83ebd22b14092bcfeb3c7c5739, type: 3}
+  m_Name: GluttonousFlame
+  m_EditorClassIdentifier: 
+  sprite: {fileID: 21300000, guid: 6184a27181a0937448946aa50a0d08bc, type: 3}
+  skillName: Gluttonous Flame
+  skillDescription: Something something
+  pattern: 1
+  distanceMin: 2
+  distanceMax: 3
+  up: 1
+  down: 1
+  behindRow: 0
+  backRow: 0
+  damageValue: 0
+  healingValue: 0
+  buffValue: 0
+  debuffValue: 0
+  types: 0000000002000000
+  flairs:
+  - {fileID: 6797519229207828504, guid: e4a65345a413eb24e8da459233589b6c, type: 3}

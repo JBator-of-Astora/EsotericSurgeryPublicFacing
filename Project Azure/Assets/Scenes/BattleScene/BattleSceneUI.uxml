@@ -1,0 +1,25 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+    <Style src="project://database/Assets/UI%20Elements/Elements/Window/ExitButton.uss?fileID=7433441132597879392&amp;guid=51b9d763e2f1f5b4794a54e2a0c4e7fa&amp;type=3#ExitButton" />
+    <engine:VisualElement name="Container" enabled="true" picking-mode="Ignore" style="flex-grow: 1; display: flex;">
+        <engine:VisualElement template="ItemButton" picking-mode="Ignore" style="justify-content: flex-start; align-content: flex-end; flex-grow: 1;">
+            <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+            <engine:VisualElement picking-mode="Ignore" style="flex-grow: 0; height: 80%;" />
+            <engine:VisualElement template="SelecteableSkill" name="VisualElement" style="height: auto; flex-direction: row; justify-content: space-around; align-self: auto; flex-grow: 1;">
+                <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+                <engine:Button name="SkillButton1" class="sectionButton" style="margin-top: 0; margin-bottom: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 16px; height: 70%; justify-content: center; width: 20%;">
+                    <engine:Label text="Item Name" name="Name" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 40px;" />
+                </engine:Button>
+                <engine:Button name="SkillButton2" class="sectionButton" style="margin-top: 0; margin-bottom: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 16px; height: 70%; justify-content: center; width: 20%;">
+                    <engine:Label text="Item Name" name="Name" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 40px;" />
+                </engine:Button>
+                <engine:Button name="SkillButton3" class="sectionButton" style="margin-top: 0; margin-bottom: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 16px; height: 70%; justify-content: center; width: 20%;">
+                    <engine:Label text="Item Name" name="Name" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 40px;" />
+                </engine:Button>
+                <engine:Button name="SkillButton4" class="sectionButton" style="margin-top: 0; margin-bottom: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 16px; height: 70%; justify-content: center; width: 20%;">
+                    <engine:Label text="Item Name" name="Name" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 40px;" />
+                </engine:Button>
+            </engine:VisualElement>
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

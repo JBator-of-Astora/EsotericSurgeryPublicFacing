@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 167f9a0a29c4c8443a8d20143c77ded3, type: 3}
+  m_Name: Encounter Data
+  m_EditorClassIdentifier: 
+  playerCharacters:
+  - FangirlRed
+  - FangirlPurple
+  - FangirlBlue
+  - FangirlGreen
+  character1Skills:
+  - Slash
+  - Rushed Heal
+  - Cheer
+  - Heal
+  character2Skills:
+  - Slash
+  - Rushed Heal
+  - Cheer
+  - Heal
+  character3Skills:
+  - Slash
+  - Rushed Heal
+  - Cheer
+  - Heal
+  character4Skills:
+  - Slash
+  - Rushed Heal
+  - Cheer
+  - Heal
+  enemyCharacters:
+  - EnemyFangirlGreen
+  - EnemyFangirlGreen
+  - EnemyFangirlGreen
+  - EnemyFangirlGreen

@@ -1,0 +1,24 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+    <engine:VisualElement name="root" style="flex-grow: 0; width: 150px; padding-left: 0; height: 100px;">
+        <engine:VisualElement name="TopSection" style="flex-grow: 0; width: 100%; height: 30px; border-left-color: rgb(255, 37, 37); border-right-color: rgb(255, 37, 37); border-top-color: rgb(255, 37, 37); border-bottom-color: rgb(255, 37, 37); border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px; background-color: rgba(0, 0, 0, 0); align-items: center; justify-content: center;">
+            <engine:VisualElement name="TitlePanel" style="flex-grow: 0; width: 140px; height: 20px; align-self: center; background-color: rgb(255, 37, 37);">
+                <engine:Label text="Area Name" style="margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; width: 100%; height: 100%; -unity-text-align: middle-center; -unity-font-definition: url(&quot;project://database/Assets/UI%20Elements/Fonts/Jura-VariableFont_wght.ttf?fileID=12800000&amp;guid=3f0983eb28f50e34bb637385d53e4dbf&amp;type=3#Jura-VariableFont_wght&quot;);" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+        <engine:VisualElement name="BottomSection" style="flex-grow: 0; width: 100%; height: 50px;">
+            <engine:VisualElement name="ProgressBar" style="flex-grow: 0; height: 10px; border-left-color: rgb(255, 37, 37); border-right-color: rgb(255, 37, 37); border-top-color: rgb(255, 37, 37); border-bottom-color: rgb(255, 37, 37); border-bottom-width: 0; margin-top: 5px; border-top-width: 0; flex-direction: row;">
+                <engine:VisualElement name="BarBackground" style="flex-grow: 1; border-right-width: 1px; margin-right: 3px; border-top-width: 1px; border-bottom-width: 1px; border-left-width: 1px; border-left-color: rgba(159, 142, 142, 0.75); border-right-color: rgba(159, 142, 142, 0.75); border-top-color: rgba(159, 142, 142, 0.75); border-bottom-color: rgba(159, 142, 142, 0.75); background-color: rgb(0, 0, 0);">
+                    <engine:VisualElement name="ProgressForeground" style="flex-grow: 1; background-color: rgb(255, 37, 37); width: 89%;" />
+                </engine:VisualElement>
+                <engine:VisualElement name="BossIcon" style="flex-grow: 0; width: 10px; background-color: rgb(255, 37, 37);" />
+            </engine:VisualElement>
+            <engine:VisualElement name="ButtonHolder" style="flex-grow: 1; padding-top: 5px; flex-direction: row; justify-content: space-between;">
+                <engine:Button text="1" name="Button1" class="sectionButton" style="flex-direction: row; width: 30px; height: 30px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                <engine:Button text="2" name="Button2" class="sectionButton" style="flex-direction: row; width: 30px; height: 30px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                <engine:Button text="3" name="Button3" class="sectionButton" style="flex-direction: row; width: 30px; height: 30px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+                <engine:Button text="4" name="Button4" class="sectionButton" style="flex-direction: row; width: 30px; height: 30px; margin-top: 0; margin-right: 0; margin-bottom: 0; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0;" />
+            </engine:VisualElement>
+        </engine:VisualElement>
+    </engine:VisualElement>
+</engine:UXML>

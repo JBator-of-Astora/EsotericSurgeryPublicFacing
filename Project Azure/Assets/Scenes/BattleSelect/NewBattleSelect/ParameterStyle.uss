@@ -1,0 +1,16 @@
+.ParameterLabel:hover {
+    background-color: rgb(143, 143, 143);
+}
+
+.ParameterLabel {
+    -unity-text-align: middle-center;
+    -unity-font-definition: url("project://database/Assets/UI%20Elements/Fonts/Liberation/LiberationSerif-BoldItalic.ttf?fileID=12800000&guid=98e5c31bcfde3f84897f49cdf17c4644&type=3#LiberationSerif-BoldItalic");
+    font-size: 8px;
+    -unity-font-style: normal;
+    height: 15px;
+    background-color: rgba(0, 0, 0, 0);
+    border-top-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+    border-left-width: 0;
+}

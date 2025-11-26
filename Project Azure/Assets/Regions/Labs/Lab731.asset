@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0603de52403664843990bef5046fb5d9, type: 3}
+  m_Name: Lab731
+  m_EditorClassIdentifier: 
+  name: Lab731
+  level1Encounters:
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  level2Encounters:
+  - {fileID: 7362072670516343461, guid: 2e56896c0f20a904da7cec09b765cfa6, type: 3}
+  - {fileID: 7362072670516343461, guid: 2e56896c0f20a904da7cec09b765cfa6, type: 3}
+  - {fileID: 7362072670516343461, guid: 2e56896c0f20a904da7cec09b765cfa6, type: 3}
+  - {fileID: 7362072670516343461, guid: 2e56896c0f20a904da7cec09b765cfa6, type: 3}
+  level3Encounters:
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  - {fileID: 230137682969310056, guid: 74a1033fb284db442b992f3fa6234c22, type: 3}
+  possibleDrops:
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  possibleMissionRewards:
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  - {fileID: 11400000, guid: 77c837a39b043c84cad1b341af3d69b2, type: 2}
+  regionalModifiers: 000000000000000000000000

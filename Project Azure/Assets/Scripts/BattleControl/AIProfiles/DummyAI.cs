@@ -1,0 +1,4 @@
+public class DummyAI : BattelAIProfileTemplate
+{
+    
+}

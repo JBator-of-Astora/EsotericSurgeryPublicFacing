@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 096647ede68507e49ab2502053bc3736, type: 3}
+  m_Name: Azerbaijan Technology
+  m_EditorClassIdentifier: 
+  skills:
+  - {fileID: 11400000, guid: 935182084d6d2714b9f781cba034fcef, type: 2}
+  - {fileID: 11400000, guid: a5e661a6111b43240bf5fd0b5bd8c2a5, type: 2}
+  - {fileID: 11400000, guid: adab2e210b62cbd4ba5fb7c89c1228fc, type: 2}
+  - {fileID: 11400000, guid: c86e277944c7e4d4ea7e8b92009b018a, type: 2}
+  - {fileID: 11400000, guid: 14023940d23a3e6438c0ee5c0f05c875, type: 2}
+  - {fileID: 11400000, guid: 49c7ff9fc42be1b47a7b28bfe78bf138, type: 2}
+  - {fileID: 11400000, guid: 534479ed6d0e3644b96610315b10712d, type: 2}
+  hasBeenBought: 00000000000000

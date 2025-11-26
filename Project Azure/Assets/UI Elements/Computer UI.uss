@@ -1,0 +1,18 @@
+.test {
+    background-color: rgb(46, 21, 180);
+}
+
+.computerButton {
+}
+
+.computerButton:hover:enabled {
+    background-color: rgb(0, 0, 0);
+}
+
+.vendorbutton:hover {
+    background-color: rgb(153, 24, 24);
+}
+
+.vendorbutton {
+    background-color: rgb(255, 37, 37);
+}

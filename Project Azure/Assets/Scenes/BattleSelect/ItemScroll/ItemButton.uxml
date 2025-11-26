@@ -1,0 +1,10 @@
+<engine:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:engine="UnityEngine.UIElements" xmlns:editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+    <engine:VisualElement template="SelecteableSkill" name="VisualElement" style="height: auto;">
+        <Style src="project://database/Assets/Scenes/HubMenu/HubStyleSheet.uss?fileID=7433441132597879392&amp;guid=4934d721101cbef47bcc77d9a59cfb2a&amp;type=3#HubStyleSheet" />
+        <engine:Button name="SkillButton" class="sectionButton" style="margin-top: 5px; margin-bottom: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 16px; height: auto; justify-content: center;">
+            <engine:Label text="Item Name" name="ItemName" style="margin-top: 5px; margin-right: 0; margin-bottom: 1px; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 14px;" />
+            <engine:Label text="Item Name" name="SerialNumber" style="margin-top: 0; margin-right: 0; margin-bottom: 5px; margin-left: 0; padding-top: 0; padding-right: 0; padding-bottom: 0; padding-left: 0; font-size: 8px;" />
+        </engine:Button>
+    </engine:VisualElement>
+</engine:UXML>
